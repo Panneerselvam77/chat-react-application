@@ -1,0 +1,98 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "username": "alice",
+      "email": "alice@example.com",
+      "password": "password123",
+      "avatarUrl": "https://i.pravatar.cc/150?img=1"
+    },
+    {
+      "id": "u2",
+      "username": "bob",
+      "email": "bob@example.com",
+      "password": "password123",
+      "avatarUrl": "https://i.pravatar.cc/150?img=2"
+    },
+    {
+      "id": "u3",
+      "username": "carol",
+      "email": "carol@example.com",
+      "password": "password123",
+      "avatarUrl": "https://i.pravatar.cc/150?img=3"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "r1",
+      "name": "General",
+      "description": "Company-wide announcements and chit-chat",
+      "type": "group"
+    },
+    {
+      "id": "r2",
+      "name": "Engineering",
+      "description": "Frontend & backend discussions",
+      "type": "group"
+    }
+  ],
+  "messages": [
+    {
+      "id": "m1",
+      "senderId": "u1",
+      "receiverId": null,
+      "roomId": "r1",
+      "text": "Welcome to Chatter Box!",
+      "timestamp": "2026-07-01T09:00:00.000Z"
+    },
+    {
+      "id": "m2",
+      "senderId": "u2",
+      "receiverId": null,
+      "roomId": "r1",
+      "text": "Glad to be here.",
+      "timestamp": "2026-07-01T09:01:00.000Z"
+    },
+    {
+      "id": "m3",
+      "senderId": "u1",
+      "receiverId": "u2",
+      "roomId": null,
+      "text": "Hey Bob, got a sec?",
+      "timestamp": "2026-07-01T09:05:00.000Z"
+    },
+    {
+      "senderId": "u1",
+      "receiverId": null,
+      "roomId": "r1",
+      "text": "hi",
+      "timestamp": "2026-07-03T04:47:41.119Z",
+      "id": "T1FGUtcUMeI"
+    },
+    {
+      "senderId": "u1",
+      "receiverId": null,
+      "roomId": "r2",
+      "text": "Hi Team",
+      "timestamp": "2026-07-03T04:47:50.386Z",
+      "id": "6daPjSZR99o"
+    },
+    {
+      "senderId": "u1",
+      "receiverId": "u2",
+      "roomId": null,
+      "text": "yes",
+      "timestamp": "2026-07-03T04:47:59.617Z",
+      "id": "LyoLji_av4k"
+    },
+    {
+      "senderId": "u1",
+      "receiverId": "u3",
+      "roomId": null,
+      "text": "hello",
+      "timestamp": "2026-07-03T04:48:06.025Z",
+      "id": "yf-qrl1NKX8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
